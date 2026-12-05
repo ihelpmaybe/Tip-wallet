@@ -6,8 +6,9 @@ Full program notes: [HELPFUL-NOTES.md](https://github.com/ihelpmaybe/pulse-trezo
 - Pulse-first Android soft wallet (EIP-681, PulseX 0% Tip fee)
 - HWW intentionally out until TIP2 — Desk owns Trezor UX
 - TIP0 done (interim): GH stays face-only — [TIP0-source.md](./TIP0-source.md); full Android tree not located this PC
+- Public face live: https://ihelpmaybe.github.io/tip-wallet/ · APK 0.1.0 + SHA-256 on README/Releases
 - TIP1+ blocked until operator names Tip source path / private remote
-- Graphene sideload is high-ROI; publish APK checksum when builds resume
+- Graphene sideload is high-ROI; refresh checksums when builds resume
 - Same-address-as-ETH risk: say it in backup/receive copy
 - SYNC with Desk = watch-only; never put seed in QR/registry
 - Backup verify (seed quiz) is soft-wallet E2E, not optional forever

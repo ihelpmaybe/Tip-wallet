@@ -7,7 +7,8 @@
 
 | Artifact | Where | Verdict |
 |----------|-------|---------|
-| Public GitHub `Tip-wallet` | this repo | **Face only** — `read.me`, TODO/AGENTS/NOTES. No Android app tree, no Gradle, no APK |
+| Public GitHub `Tip-wallet` | this repo | **Face only** — README, `read.me`, TODO/AGENTS/NOTES + **Release APK 0.1.0**. No Android app tree / Gradle in-tree |
+| Pages face | `ihelpmaybe.github.io/tip-wallet/` | Install / safety / checksum landing (not a meta-refresh stub) |
 | Program folder `pulse-trezor-org/` | Desktop | No Tip app clone until this face repo; no `android/` / `apps/mobile` |
 | Org other repos | ihelpmaybe | No second Tip code host listed; EIP-681 helpers are `Internetmoney681-Android` / Chrome (pay-link only, not Tip) |
 
@@ -26,7 +27,7 @@
 
 - Product promise (from `read.me`): update-over-install; PulseChain 369; optional 943; PulseX 0% fee; no HWW/WC in Tip v1.  
 - **Build steps:** unknown until source path + toolchain notes exist.  
-- **APK channel:** publish checksums here when builds resume; Graphene sideload = pen requirement (platform TODO).
+- **APK channel:** `0.1.0` / `Tip-Wallet.apk` on Releases; SHA-256 on README + Pages face. Republish checksums on each new build. Graphene sideload = pen requirement (platform TODO).
 
 ## Next
 

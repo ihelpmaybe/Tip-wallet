@@ -47,7 +47,7 @@ Native PLS and ERC-20 transfers only. Contract-call pay links are rejected.
 
 ## Repo layout
 
-This public repo is the **product face**: install notes, checksums, program TODOs, and release APKs.
+This public repo is the **product face**: `index.html` peek (same as hub Pages), install notes, checksums, program TODOs, and release APKs.
 
 Full Android app source is **not** published here yet. Status and rules: [TIP0-source.md](./TIP0-source.md). Do not invent a second soft wallet — wait for the real Tip tree.
 

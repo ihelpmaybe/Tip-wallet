@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "Tip-wallet",
+  "name": "Tip wallet",
+  "visit_slug": "tip",
+  "public": true,
+  "repo": "https://github.com/ihelpmaybe/Tip-wallet",
+  "faces": [
+    { "role": "hub", "url": "https://ihelpmaybe.github.io/tip-wallet/" }
+  ],
+  "health_url": null,
+  "dependabot": true,
+  "package_dirs": [],
+  "footer": true,
+  "analytics": true,
+  "sealed": false,
+  "notes": "Face-only public repo + Release APK. App source not public (TIP0). Opaque APK is a named residual — verify SHA-256 before install."
+}

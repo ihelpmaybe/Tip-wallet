@@ -9,7 +9,7 @@ Full program notes: [HELPFUL-NOTES.md](https://github.com/ihelpmaybe/pulse-trezo
 - Public face live: https://ihelpmaybe.github.io/tip-wallet/ · APK 0.1.0 + SHA-256 on README/Releases
 - TIP1+ blocked until operator names Tip source path / private remote
 - Graphene sideload is high-ROI; refresh checksums when builds resume
-- Same-address-as-ETH risk: say it in backup/receive copy
+- Same-address-as-ETH risk: said on live face + README (confirm PulseChain before moving funds); keep in-app backup/receive copy when source opens
 - SYNC with Desk = watch-only; never put seed in QR/registry
 - Backup verify (seed quiz) is soft-wallet E2E, not optional forever
 - Align RPC/tokens with platform SYNC4 pack when code is reachable

@@ -1,6 +1,6 @@
 # Agent / contributor notes
 
-You are helping **ihelpmaybe** and contributor **[@togosh](https://github.com/togosh)** on Tip wallet and related PulseChain tooling.
+You are helping **ihelpmaybe** on Tip wallet and related PulseChain tooling.
 
 ## This repo
 
